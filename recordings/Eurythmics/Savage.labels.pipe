@@ -1,0 +1,51 @@
+SelectTime: Start=0.000000 End=287.800000
+AddLabel:
+SetLabel: Label=0 Text="Beethoven (I Love to Listen to)" Start=0.000000 End=287.800000
+SelectTime: Start=294.800000 End=557.800000
+AddLabel:
+SetLabel: Label=1 Text="I’ve Got a Lover (Back in Japan)" Start=294.800000 End=557.800000
+SelectTime: Start=568.600000 End=786.000000
+AddLabel:
+SetLabel: Label=2 Text="Do You Want to Break Up?" Start=568.600000 End=786.000000
+SelectTime: Start=786.000000 End=1030.400000
+AddLabel:
+SetLabel: Label=3 Text="You Have Placed a Chill in My Heart" Start=786.000000 End=1030.400000
+SelectTime: Start=1030.400000 End=1032.400000
+AddLabel:
+SetLabel: Label=4 Text="Shame" Start=1030.400000 End=1032.400000
+SelectTime: Start=1288.000000 End=1528.800000
+AddLabel:
+SetLabel: Label=5 Text="Savage" Start=1288.000000 End=1528.800000
+SelectTime: Start=1538.200000 End=1802.600000
+AddLabel:
+SetLabel: Label=6 Text="I Need a Man" Start=1538.200000 End=1802.600000
+SelectTime: Start=1802.600000 End=2026.400000
+AddLabel:
+SetLabel: Label=7 Text="Put the Blame on Me" Start=1802.600000 End=2026.400000
+SelectTime: Start=2026.400000 End=2232.800000
+AddLabel:
+SetLabel: Label=8 Text="Heaven" Start=2026.400000 End=2232.800000
+SelectTime: Start=2232.800000 End=2448.000000
+AddLabel:
+SetLabel: Label=9 Text="Wide Eyed Girl" Start=2232.800000 End=2448.000000
+SelectTime: Start=2448.000000 End=2452.600000
+AddLabel:
+SetLabel: Label=10 Text="I Need You" Start=2448.000000 End=2452.600000
+SelectTime: Start=2648.600000 End=2678.200000
+AddLabel:
+SetLabel: Label=11 Text="Brand New Day" Start=2648.600000 End=2678.200000
+SelectTime: Start=2869.000000 End=3133.200000
+AddLabel:
+SetLabel: Label=12 Text="Beethoven (extended 12″ Philharmonic version)" Start=2869.000000 End=3133.200000
+SelectTime: Start=3140.000000 End=3479.000000
+AddLabel:
+SetLabel: Label=13 Text="Shame (12″ dance mix)" Start=3140.000000 End=3479.000000
+SelectTime: Start=3479.000000 End=3834.800000
+AddLabel:
+SetLabel: Label=14 Text="I Need a Man (Macho mix)" Start=3479.000000 End=3834.800000
+SelectTime: Start=3834.800000 End=4021.800000
+AddLabel:
+SetLabel: Label=15 Text="I Need You (live)" Start=3834.800000 End=4021.800000
+SelectTime: Start=4021.800000 End=4219.000000
+AddLabel:
+SetLabel: Label=16 Text="Come Together" Start=4021.800000 End=4219.000000

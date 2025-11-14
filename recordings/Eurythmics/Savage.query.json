@@ -1,0 +1,262 @@
+{
+  "id": "bd3ca2f1-4979-4ab8-870c-493b2db113a1",
+  "title": "Savage",
+  "status": "Official",
+  "quality": "normal",
+  "disambiguation": "special edition",
+  "packaging": "Digipak",
+  "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+  },
+  "date": "2005-11-14",
+  "country": "XE",
+  "release-event-list": [
+    {
+      "date": "2005-11-14",
+      "area": {
+        "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+        "name": "Europe",
+        "sort-name": "Europe",
+        "iso-3166-1-code-list": [
+          "XE"
+        ]
+      }
+    },
+    {
+      "date": "2005-11-14",
+      "area": {
+        "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+        "name": "United Kingdom",
+        "sort-name": "United Kingdom",
+        "iso-3166-1-code-list": [
+          "GB"
+        ]
+      }
+    }
+  ],
+  "release-event-count": 2,
+  "barcode": "828765611923",
+  "asin": "B0000CFXNT",
+  "cover-art-archive": {
+    "artwork": "true",
+    "count": "8",
+    "front": "true",
+    "back": "true"
+  },
+  "medium-list": [
+    {
+      "position": "1",
+      "format": "CD",
+      "track-list": [
+        {
+          "id": "d0e2962a-6699-41d3-8614-a8767bc7b7f4",
+          "position": "1",
+          "number": "1",
+          "length": "295000",
+          "recording": {
+            "id": "139c3a98-2e58-4e64-ba2b-856ad6482297",
+            "title": "Beethoven (I Love to Listen to)",
+            "length": "290000"
+          },
+          "track_or_recording_length": "295000"
+        },
+        {
+          "id": "66749eac-c994-4c40-882b-9f38d52985c4",
+          "position": "2",
+          "number": "2",
+          "length": "271000",
+          "recording": {
+            "id": "5c0debd7-a31f-4aac-9612-bdf4b2610f2f",
+            "title": "I’ve Got a Lover (Back in Japan)",
+            "length": "267066"
+          },
+          "track_or_recording_length": "271000"
+        },
+        {
+          "id": "589dc071-be29-4f32-9fac-1c545a75a549",
+          "position": "3",
+          "number": "3",
+          "length": "223000",
+          "recording": {
+            "id": "044d8d4e-0c5c-4725-92f3-ab73d2f57e51",
+            "title": "Do You Want to Break Up?",
+            "length": "219866"
+          },
+          "track_or_recording_length": "223000"
+        },
+        {
+          "id": "5cf8eaf0-2f12-4db2-a5f7-1fc1720dc8c7",
+          "position": "4",
+          "number": "4",
+          "length": "235000",
+          "recording": {
+            "id": "2854d0e2-370f-4460-868b-b2ef3b21fd55",
+            "title": "You Have Placed a Chill in My Heart",
+            "length": "233773"
+          },
+          "track_or_recording_length": "235000"
+        },
+        {
+          "id": "895d3eec-8344-425f-8df1-5ca2be12f029",
+          "position": "5",
+          "number": "5",
+          "length": "270000",
+          "recording": {
+            "id": "50cee6f0-d90b-48b8-b753-3a700fa5a539",
+            "title": "Shame",
+            "length": "265506"
+          },
+          "track_or_recording_length": "270000"
+        },
+        {
+          "id": "5fbda2cf-5a4d-4fa5-a7ab-fc582ef18b03",
+          "position": "6",
+          "number": "6",
+          "length": "252000",
+          "recording": {
+            "id": "df0344f2-f994-4fc4-bc28-c71529e60df5",
+            "title": "Savage",
+            "length": "250626"
+          },
+          "track_or_recording_length": "252000"
+        },
+        {
+          "id": "08380797-d8c2-4d77-8a44-207c4a57c431",
+          "position": "7",
+          "number": "7",
+          "length": "266000",
+          "recording": {
+            "id": "3c63713b-ac54-41d1-b8b9-0a77e5279f8d",
+            "title": "I Need a Man",
+            "length": "263773"
+          },
+          "track_or_recording_length": "266000"
+        },
+        {
+          "id": "718147f2-86a8-4e19-8233-ed94b48d2a30",
+          "position": "8",
+          "number": "8",
+          "length": "224000",
+          "recording": {
+            "id": "461580f3-fb2b-4ba3-b6c4-9d597ba55baa",
+            "title": "Put the Blame on Me",
+            "length": "225440"
+          },
+          "track_or_recording_length": "224000"
+        },
+        {
+          "id": "bc8a6209-b4a7-4491-aa0f-8902d905139e",
+          "position": "9",
+          "number": "9",
+          "length": "209000",
+          "recording": {
+            "id": "25cb3393-5d9f-4e99-b584-5fddcb2cf061",
+            "title": "Heaven",
+            "length": "208360"
+          },
+          "track_or_recording_length": "209000"
+        },
+        {
+          "id": "9b5fb92d-e54f-47b4-b853-072c686bb5b0",
+          "position": "10",
+          "number": "10",
+          "length": "211000",
+          "recording": {
+            "id": "e3b2d8c9-51c8-4188-86fc-cb744032112a",
+            "title": "Wide Eyed Girl",
+            "length": "208840"
+          },
+          "track_or_recording_length": "211000"
+        },
+        {
+          "id": "0c2cb013-1d7e-4230-be14-9b7f348fbc3d",
+          "position": "11",
+          "number": "11",
+          "length": "204000",
+          "recording": {
+            "id": "61db76a9-f3e2-4458-99ba-ca26e8da6dfa",
+            "title": "I Need You",
+            "length": "203933"
+          },
+          "track_or_recording_length": "204000"
+        },
+        {
+          "id": "a10d7786-c84b-4bb0-8ebf-df9f582f9840",
+          "position": "12",
+          "number": "12",
+          "length": "221000",
+          "recording": {
+            "id": "34a15712-06fb-43c3-a23f-8de57162cbbc",
+            "title": "Brand New Day",
+            "length": "222866"
+          },
+          "track_or_recording_length": "221000"
+        },
+        {
+          "id": "136e5c64-78eb-4594-b4a3-72aadeadcf25",
+          "position": "13",
+          "number": "13",
+          "length": "272000",
+          "recording": {
+            "id": "5e7c7980-68e4-451b-a727-330edb00e7eb",
+            "title": "Beethoven (extended 12″ Philharmonic version)",
+            "length": "272000"
+          },
+          "track_or_recording_length": "272000"
+        },
+        {
+          "id": "2833122a-7d8b-4ed8-b849-e23735cf1dbe",
+          "position": "14",
+          "number": "14",
+          "length": "340000",
+          "recording": {
+            "id": "903b8d4e-8f2c-4d85-a7a3-9afacb6812f2",
+            "title": "Shame (12″ dance mix)",
+            "length": "340000"
+          },
+          "track_or_recording_length": "340000"
+        },
+        {
+          "id": "0adc6755-1461-4aaa-9280-10eefb88096b",
+          "position": "15",
+          "number": "15",
+          "title": "I Need a Man (12″ Macho mix)",
+          "length": "358000",
+          "recording": {
+            "id": "4d166059-71b7-4c6a-b2d2-1809c6a5afb4",
+            "title": "I Need a Man (Macho mix)",
+            "length": "358000"
+          },
+          "track_or_recording_length": "358000"
+        },
+        {
+          "id": "8122353c-1cb2-447c-bdfd-945a30b63130",
+          "position": "16",
+          "number": "16",
+          "length": "189000",
+          "recording": {
+            "id": "3f70721e-8fc4-46d7-8703-d355dc356562",
+            "title": "I Need You (live)",
+            "length": "189000"
+          },
+          "track_or_recording_length": "189000"
+        },
+        {
+          "id": "35595ea6-1e5f-4b87-9aab-281afdecd22e",
+          "position": "17",
+          "number": "17",
+          "length": "203000",
+          "recording": {
+            "id": "f9c92a0c-92d9-4e83-9047-b07786837af3",
+            "title": "Come Together",
+            "length": "203000"
+          },
+          "track_or_recording_length": "203000"
+        }
+      ],
+      "track-count": 17
+    }
+  ],
+  "medium-count": 1
+}

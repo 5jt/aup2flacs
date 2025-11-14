@@ -1,0 +1,136 @@
+{
+  "segments": [
+    287.8,
+    5.399999999999977,
+    1.6000000000000227,
+    263.00000000000006,
+    10.799999999999955,
+    217.39999999999998,
+    244.4000000000001,
+    2.0,
+    255.5999999999999,
+    240.80000000000018,
+    4.599999999999909,
+    4.7999999999999545,
+    264.4000000000001,
+    223.79999999999995,
+    206.4000000000001,
+    215.19999999999982,
+    4.599999999999909,
+    2.400000000000091,
+    6.400000000000091,
+    187.20000000000027,
+    29.59999999999991,
+    6.199999999999818,
+    184.5999999999999,
+    264.2000000000003,
+    6.799999999999727,
+    339.0,
+    355.8000000000002,
+    187.0,
+    197.19999999999982,
+    0.30897959183675994
+  ],
+  "partition": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    4,
+    5,
+    5,
+    6,
+    6,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    11,
+    11,
+    11,
+    12,
+    12,
+    12,
+    13,
+    13,
+    14,
+    15,
+    16,
+    17,
+    17
+  ],
+  "tracks": [
+    {
+      "title": "Beethoven (I Love to Listen to)",
+      "length": 295.0
+    },
+    {
+      "title": "I’ve Got a Lover (Back in Japan)",
+      "length": 271.0
+    },
+    {
+      "title": "Do You Want to Break Up?",
+      "length": 223.0
+    },
+    {
+      "title": "You Have Placed a Chill in My Heart",
+      "length": 235.0
+    },
+    {
+      "title": "Shame",
+      "length": 270.0
+    },
+    {
+      "title": "Savage",
+      "length": 252.0
+    },
+    {
+      "title": "I Need a Man",
+      "length": 266.0
+    },
+    {
+      "title": "Put the Blame on Me",
+      "length": 224.0
+    },
+    {
+      "title": "Heaven",
+      "length": 209.0
+    },
+    {
+      "title": "Wide Eyed Girl",
+      "length": 211.0
+    },
+    {
+      "title": "I Need You",
+      "length": 204.0
+    },
+    {
+      "title": "Brand New Day",
+      "length": 221.0
+    },
+    {
+      "title": "Beethoven (extended 12″ Philharmonic version)",
+      "length": 272.0
+    },
+    {
+      "title": "Shame (12″ dance mix)",
+      "length": 340.0
+    },
+    {
+      "title": "I Need a Man (Macho mix)",
+      "length": 358.0
+    },
+    {
+      "title": "I Need You (live)",
+      "length": 189.0
+    },
+    {
+      "title": "Come Together",
+      "length": 203.0
+    }
+  ]
+}
